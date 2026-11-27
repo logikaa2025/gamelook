@@ -1,0 +1,133 @@
+body {
+    background-color: #171326 !important;
+    color: white;
+}
+
+h1 {
+    display: block;
+    background-color: #673AB7;
+}
+
+h2 {
+    display: block;
+    background-color: #800080;
+}
+p{
+    font-size: 20px;
+}
+
+img {
+    width: 450px;
+    height: 250px;
+    border-radius: 5px;
+    object-fit: cover;
+    max-width: 100%;
+}
+
+.next {
+    display: inline-block;
+    border-radius: 100px;
+    background-color: #800080;
+    margin: 5px;
+    padding: 8px 15px;
+    color: white;
+    text-decoration: none;
+}
+
+p {
+    color: white;
+}
+
+li {
+    color: white;
+}
+
+.foto {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.purchase {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #241D35;
+    border: 1px solid #9147FF;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 30px auto;
+    width: 90%;
+}
+
+.price p {
+    color: #C4BBD5;
+    margin: 0;
+    font-size: 16px;
+}
+
+.price h2 {
+    background: none;
+    color: #C4A5FF;
+    font-size: 35px;
+    margin: 0;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 25px auto;
+    width: 90%;
+}
+
+.features li {
+    background-color: #241D35;
+    border: 1px solid #9147FF;
+    border-radius: 15px;
+    padding: 25px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.features li:hover {
+    background-color: #35274D;
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #9147FF66;
+}
+
+.kyputu {
+    background-color: #9147FF;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 35px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.kyputu:hover {
+    background-color: #7632D8;
+    box-shadow: 0 0 20px #9147FF66;
+    transform: translateY(-3px);
+}
+
+.kyputu:disabled {
+    background-color: #258754;
+    cursor: default;
+    transform: none;
+    box-shadow: none;
+}
+
+footer {
+    color: white;
+    text-align: center;
+    background-color: #800080;
+    padding: 15px;
+}

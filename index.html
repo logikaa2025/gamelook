@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameLook</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="menu">
+
+        <img class="logo" src="foto/logo.png">
+
+        <span class="brand">Game<span>Look</span></span>
+
+        <nav>
+            <button class="ret active" id="home">Головна</button>
+            <button class="ret" id="favorites">Обране ♡</button>
+            <button class="ret" id="account">Акаунт</button>
+        </nav>
+
+    </div>
+
+    <div class="search-box">
+        <input id="search" type="text" placeholder="🔍 Пошук гри...">
+    </div>
+
+    <h1>Відкривай світ ігор</h1>
+
+    <p class="subtitle">
+        Знайди свою наступну улюблену гру
+    </p>
+
+    <div id="carouselExample" class="carousel slide"
+         data-bs-ride="carousel" data-bs-interval="4000">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuS-pAJvRmvvFkyKRetb63tlh84HIDys7jPVABodPlAguVNZ6piXftHxk&s=10" class="d-block w-100">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR59zQ1yhkJQ3G6YsCeiAWgAcqpCqiNc9DNj0_evZO2uQ&s=10" class="d-block w-100">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000016330/d94d2186ef03c930392253c83c84af0c73b7e57cd902a526b09b4155a25930fe" class="d-block w-100">
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button"
+                data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button"
+                data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+
+</header>
+
+<main>
+
+    <div class="catalog-title">
+        <h2 id="catalogTitle">Популярні ігри 🔥</h2>
+        <p id="counter"></p>
+    </div>
+
+    <div class="games">
+
+        <!-- MINECRAFT -->
+
+        <div class="game-card" data-name="Minecraft">
+
+            <a href="minecraft.html">
+                <img src="foto/minc.png">
+            </a>
+
+            <div class="game-info">
+                <h3>Minecraft</h3>
+                <p>Пісочниця · Виживання</p>
+
+                <a href="minecraft.html" class="details">
+                    Детальніше
+                </a>
+
+                <button class="like">♡</button>
+            </div>
+
+        </div>
+
+        <!-- HALF-LIFE 2 -->
+
+        <div class="game-card" data-name="Half-Life 2">
+
+            <a href="halflife.html">
+                <img src="foto/half.jpg">
+            </a>
+
+            <div class="game-info">
+                <h3>Half-Life 2</h3>
+                <p>Шутер · Пригоди</p>
+
+                <a href="halflife.html" class="details">
+                    Детальніше
+                </a>
+
+                <button class="like">♡</button>
+            </div>
+
+        </div>
+
+        <!-- GOD OF WAR -->
+
+        <div class="game-card" data-name="God of War">
+
+            <a href="godofwar.html">
+                <img src="foto/god.jpg">
+            </a>
+
+            <div class="game-info">
+                <h3>God of War</h3>
+                <p>Екшен · Пригоди</p>
+
+                <a href="godofwar.html" class="details">
+                    Детальніше
+                </a>
+
+                <button class="like">♡</button>
+            </div>
+
+        </div>
+
+        <!-- COUNTER-STRIKE 2 -->
+
+        <div class="game-card" data-name="Counter-Strike 2 CS2">
+
+            <a href="cs2.html">
+                <img src="foto/cs2.jpg">
+            </a>
+
+            <div class="game-info">
+                <h3>Counter-Strike 2</h3>
+                <p>Шутер · Мультиплеєр</p>
+
+                <a href="cs2.html" class="details">
+                    Детальніше
+                </a>
+
+                <button class="like">♡</button>
+            </div>
+
+        </div>
+
+        <!-- DOOM -->
+
+        <div class="game-card" data-name="DOOM">
+
+            <a href="doom.html">
+                <img src="foto/doom.jpg">
+            </a>
+
+            <div class="game-info">
+                <h3>DOOM</h3>
+                <p>Екшен · Шутер</p>
+
+                <a href="doom.html" class="details">
+                    Детальніше
+                </a>
+
+                <button class="like">♡</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <p id="empty" hidden>Ігор не знайдено 🎮</p>
+
+</main>
+
+<footer class="tor">
+
+    <h3>GameLook — твій світ ігор! 🎮</h3>
+
+    <p>Відкривай нові ігри та знаходь цікаві пригоди!</p>
+
+    <p>© 2026 GameLook. Усі права захищені.</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+

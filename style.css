@@ -1,0 +1,315 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #171326;
+    color: white;
+    font-family: 'Nunito', sans-serif;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* МЕНЮ */
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 5%;
+    background-color: #100D1C;
+    border-bottom: 1px solid #35274D;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: 900;
+}
+
+.brand span {
+    color: #9147FF;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.ret {
+    border: 1px solid transparent;
+    border-radius: 12px;
+    background-color: #241D35;
+    color: white;
+    padding: 10px 20px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.ret:hover,
+.ret.active {
+    background-color: #9147FF;
+    box-shadow: 0 0 15px #9147FF55;
+}
+
+/* ПОШУК */
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+input {
+    width: 575px;
+    max-width: 100%;
+    padding: 15px 25px;
+    border-radius: 30px;
+    background-color: #100D1C;
+    border: 1px solid #7C3AED;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #C4A5FF;
+    box-shadow: 0 0 20px #9147FF44;
+}
+
+input::placeholder {
+    color: #A79DBB;
+}
+
+/* ЗАГОЛОВОК */
+
+h1 {
+    text-align: center;
+    font-size: 45px;
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.subtitle {
+    text-align: center;
+    color: #A79DBB;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* КАРУСЕЛЬ */
+
+#carouselExample {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 1px solid #45345F;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    background-color: #00000020;
+}
+
+/* КАТАЛОГ */
+
+main {
+    max-width: 1250px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.catalog-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.catalog-title h2 {
+    font-weight: 800;
+    font-size: 28px;
+}
+
+#counter {
+    color: #A79DBB;
+}
+
+.games {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* КАРТКИ ІГОР */
+
+.game-card {
+    background-color: #241D35;
+    border: 1px solid #3B2D52;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-7px);
+    border-color: #9147FF;
+    box-shadow: 0 10px 30px #9147FF30;
+}
+
+.game-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.game-info {
+    padding: 20px;
+}
+
+.game-info h3 {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.game-info p {
+    color: #A79DBB;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* КНОПКИ КАРТОК */
+
+.details {
+    background-color: #9147FF;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    color: white;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.details:hover {
+    background-color: #7632D8;
+}
+
+.like {
+    background-color: #35274D;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 23px;
+    width: 45px;
+    height: 44px;
+    vertical-align: middle;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+.like:hover,
+.like.liked {
+    background-color: #E83E75;
+}
+
+#empty {
+    text-align: center;
+    padding: 50px;
+    font-size: 24px;
+    color: #A79DBB;
+}
+
+/* ВІКНО ІНФОРМАЦІЇ */
+
+.modal-window {
+    position: fixed;
+    inset: 0;
+    background-color: #000000BB;
+    backdrop-filter: blur(7px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.modal-content-custom {
+    position: relative;
+    width: 500px;
+    max-width: 100%;
+    background-color: #241D35;
+    border: 1px solid #9147FF;
+    border-radius: 25px;
+    padding: 25px;
+}
+
+#modalImage {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+#modalTitle {
+    font-weight: 900;
+}
+
+#modalDescription {
+    color: #C4BBD5;
+    line-height: 1.7;
+}
+
+#closeModal {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: none;
+    border-radius: 50%;
+    background-color: #9147FF;
+    color: white;
+    width: 35px;
+    height: 35px;
+}
+
+/* FOOTER */
+
+footer {
+    color: white;
+    text-align: center;
+    background-color: #100D1C;
+    border-top: 1px solid #35274D;
+    padding: 35px 20px;
+    margin-top: 60px;
+}
+
+footer h3 {
+    color: #C4A5FF;
+    font-weight: 800;
+}
+
+footer p {
+    color: #A79DBB;
+}
+
+
